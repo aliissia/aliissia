@@ -16,4 +16,9 @@ I’m an IT student learning how Linux systems work and how to secure them. I bu
 - [IT Services](https://github.com/aliissia/IT_card) — a landing page with sections for services, technologies and contacts.
 
 <!-- projects:start -->
+
+## More projects
+
+- [`linux-task-sticker`](https://github.com/aliissia/linux-task-sticker)
+
 <!-- projects:end -->
