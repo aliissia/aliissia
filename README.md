@@ -14,3 +14,6 @@ I’m an IT student learning how Linux systems work and how to secure them. I bu
 
 - [Digital Business Card](https://github.com/aliissia/digital-business-card) — a personal introduction and profile links.
 - [IT Services](https://github.com/aliissia/IT_card) — a landing page with sections for services, technologies and contacts.
+
+<!-- projects:start -->
+<!-- projects:end -->
