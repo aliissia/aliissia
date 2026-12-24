@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250">
+<defs>
+<linearGradient id="bg"><stop stop-color="#110e20"/><stop offset="1" stop-color="#322059"/></linearGradient>
+<radialGradient id="planet" cx=".28" cy=".2" r=".85"><stop stop-color="#ffcafd"/><stop offset=".44" stop-color="#aa74ff"/><stop offset=".8" stop-color="#6039ab"/><stop offset="1" stop-color="#281449"/></radialGradient>
+<pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#c19fff" opacity=".21"/></pattern>
+</defs>
+<rect width="1000" height="250" rx="20" fill="url(#bg)"/><rect width="1000" height="250" rx="20" fill="url(#grid)"/>
+<g font-family="DejaVu Sans Mono,monospace" font-size="21"><text x="50" y="58" fill="#cbaaff">aliissia@linux:~$ whoami</text><text x="46" y="144" font-family="DejaVu Sans,sans-serif" font-size="70" font-weight="bold" fill="#fff5ff">Hi, I’m Alisa</text><path d="M520 144h35" stroke="#cc94ff" stroke-width="8"/><text x="50" y="204" fill="#dbccff">Linux  /  Python  /  Cybersecurity</text></g>
+<g transform="translate(799 124) rotate(-23)"><ellipse rx="159" ry="33" fill="none" stroke="#dcbeff" stroke-width="3"/><circle r="82" fill="url(#planet)"/><path d="M-159 0A159 33 0 0 0 159 0" fill="none" stroke="#f3d9ff" stroke-width="4"/><circle cx="-124" cy="21" r="8" fill="#ffc7ec"/></g>
+<path fill="#fff" d="M671 36l3 12 12 3-12 3-3 12-3-12-12-3 12-3zM930 162l3 13 13 3-13 3-3 13-3-13-13-3 13-3z"/>
+</svg>
